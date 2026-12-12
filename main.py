@@ -1,19 +1,20 @@
 """The 3-Ingredient Home Recipe That Tastes Expensive.
 
 Writes one line (at most 160 characters) to /output/entry.txt:
-exactly three cheap ingredients — spaghetti, salted butter, lemon —
-elevated by technique alone: browning the butter to hazelnut,
-finishing the pasta a minute shy of done in the pan, and emulsifying
-with lemon zest, juice and a measured splash of pasta water.
-Salted butter carries the seasoning, so no fourth ingredient sneaks in.
+exactly three cheap ingredients — cauliflower, salted butter, lemon —
+elevated by technique alone. A whole cauliflower roasted 45 minutes
+at 220°C until its edges char gets steakhouse-style drama; basting
+it in brown butter adds nutty richness, and lemon zest and juice cut
+through with brightness. Salted butter carries the seasoning, so
+no fourth ingredient sneaks in.
 """
 
 import os
 
 LINE = (
-    "200g spaghetti, 60g salted butter, 1 lemon: brown butter to "
-    "hazelnut; toss pasta 1 minute shy of done with zest, juice, "
-    "120ml pasta water till glossy, silky."
+    "1 cauliflower, 80g salted butter, 1 lemon: roast 45 min at "
+    "220°C till edges char; baste in brown butter, shower zest, "
+    "squeeze juice. Pure steakhouse drama."
 )
 
 
